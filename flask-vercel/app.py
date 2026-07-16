@@ -1,4 +1,4 @@
-from flask import Flask, render_template, rendet_template
+from flask import Flask, render_template, render_template
 
 app = Flask(__name__)
 
